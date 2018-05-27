@@ -8,13 +8,13 @@ Welcome to the [U.S. Life Cycle Inventory (LCI) Database Content Repository](htt
 <br>
 
 ## List of Resources
-### [Submission Handbook](./submission_handbook/00-sub-handbook-landing.md)
+### [Submission Handbook](https://github.com/uslci-admin/private-uslci-content/edit/dev/docs/submission_handbook/00-sub-handbook-landing.md)
 ### USLCI Release Information
   * [Change log](./release_info/change-log.md)
   * [Release downloads](./release_info/release-downloads.md)
   * [Release statistics](./release_info/release-stats.md)
 ### Supplementary Resources
-  * [openLCA Software & Methods - Current Downloads](https://www.openlca.org/download/)
+  * [openLCA Software & Methods - Current Downloads](https://www.openlca.org/download/) - Contains:
     * openLCA LCIA method pack 1.5.7
     * openLCA LCIA method pack 1.5.6 as database for openLCA 1.5
     * US EPA - Data Quality System
