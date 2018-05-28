@@ -2,13 +2,13 @@ Welcome to the [U.S. Life Cycle Inventory (LCI) Database Content Repository](htt
 
 ###### Table 1. Key USLCI Supplementary Resources
 
-| [Data Submission Handbook](./00-sub-handbook-landing.md) | [USLCI Release Downloads](https://github.com/uslci-admin/private-uslci-content/blob/dev/docs/release_info/release-downloads.md) |  
+| [USLCI Submission Handbook](https://github.com/uslci-admin/private-uslci-content/blob/dev/docs/submission_handbook/00-sub-handbook-landing.md) | [USLCI Release Downloads](https://github.com/uslci-admin/private-uslci-content/blob/dev/docs/release_info/release-downloads.md) |  
 |:---:|:---:|   
 | Guidelines and resources for publishing data in the USLCI | Complete USLCI downloads in the most common data formats |  
 <br>
 
 ## List of Resources
-### [Submission Handbook](./00-sub-handbook-landing.md)
+### [USLCI Submission Handbook](https://github.com/uslci-admin/private-uslci-content/blob/dev/docs/submission_handbook/00-sub-handbook-landing.md)      
 ### USLCI Release Information
   * [Change log](./release_info/change-log.md)
   * [Release downloads](./release_info/release-downloads.md)
