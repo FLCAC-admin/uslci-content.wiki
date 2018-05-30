@@ -1,18 +1,18 @@
-Welcome to the [U.S. Life Cycle Inventory (LCI) Database Content Repository](https://github.com/uslci-admin/private-uslci-content).  This repository contains supplemental resources for the [**USLCI online database**](https://uslci.lcacommons.gov/uslci/search).  The most important resources are shown in Table 1.  A complete list of USLCI resources is given in the List of Resources section below.
+Welcome to the U.S. Life Cycle Inventory (LCI) Database Content Repository.  This repository contains supplemental resources for the [**USLCI online database**](https://uslci.lcacommons.gov/uslci/search).  The most important resources are shown in Table 1.  A complete list of USLCI resources is given in the List of Resources section below.
 
 ###### Table 1. Key USLCI Supplementary Resources
 
-| [USLCI Submission Handbook](https://github.com/uslci-admin/private-uslci-content/blob/dev/docs/submission_handbook/00-sub-handbook-landing.md) | [USLCI Release Downloads](https://github.com/uslci-admin/private-uslci-content/blob/dev/docs/release_info/release-downloads.md) |  
+| [USLCI Submission Handbook](https://github.com/uslci-admin/uslci-content/blob/dev/docs/submission_handbook/00-sub-handbook-landing.md) | [USLCI Release Downloads](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/release-downloads.md) |  
 |:---:|:---:|   
 | Guidelines and resources for publishing data in the USLCI | Complete USLCI downloads in the most common data formats |  
 <br>
 
 ## List of Resources
-### [USLCI Submission Handbook](https://github.com/uslci-admin/private-uslci-content/blob/dev/docs/submission_handbook/00-sub-handbook-landing.md)      
+### [USLCI Submission Handbook](https://github.com/uslci-admin/uslci-content/blob/dev/docs/submission_handbook/00-sub-handbook-landing.md)      
 ### USLCI Release Information
-  * [Change log](https://github.com/uslci-admin/private-uslci-content/blob/dev/docs/release_info/change-log.md)
-  * [USLCI Release Downloads](https://github.com/uslci-admin/private-uslci-content/blob/dev/docs/release_info/release-downloads.md)     
-  * [Release statistics](https://github.com/uslci-admin/private-uslci-content/blob/dev/docs/release_info/release-stats.md)
+  * [Change log](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/change-log.md)
+  * [USLCI Release Downloads](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/release-downloads.md)     
+  * [Release statistics](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/release-stats.md)
 ### Supplementary Resources
   * [openLCA Software & Methods - Current Downloads](https://www.openlca.org/download/) - Contains:
     * openLCA LCIA method pack 1.5.7
