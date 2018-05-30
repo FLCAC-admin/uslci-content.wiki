@@ -1,7 +1,7 @@
 ## Popular Links  
 [USLCI Submission Handbook](https://github.com/uslci-admin/uslci-content/blob/dev/docs/submission_handbook/00-sub-handbook-landing.md)  
 
-[Metadata Guidance Tables](https://github.com/uslci-admin/uslci-content/blob/dev/docs/submission_handbook/02-how-to-publish-in-the-uslci.md#metadata-guidance-tables)
+[openLCA & Metadata Guidance](https://github.com/uslci-admin/uslci-content/blob/dev/docs/submission_handbook/02-how-to-publish-in-the-uslci.md#guidance-data-compilation-openlca)
 
 [USLCI Database Online][uslci]       
     
