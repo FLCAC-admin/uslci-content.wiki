@@ -9,4 +9,6 @@
     
 [openLCA Downloads](https://www.openlca.org/download/)       
 
+[EPA Chemistry Dashboard](https://comptox.epa.gov/dashboard)
+
 [uslci]: https://uslci.lcacommons.gov/
