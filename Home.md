@@ -21,3 +21,4 @@ Welcome to the U.S. Life Cycle Inventory (LCI) Database Content Repository.  Thi
     * US EPA - Data Quality System
   * [openLCA Software - Older Versions](https://sourceforge.net/projects/openlca/files/openlca_framework/)
   * [openLCA Manuals & Learning Resources](https://www.openlca.org/learning/)
+  * [EPA Chemistry Dashboard](https://comptox.epa.gov/dashboard) - provides access to chemical structures, synonyms (for nomenclature purposes), and other physicochemical property data associated with chemical substances; data are compiled from EPA's computational toxicology research databases and public domain databases
