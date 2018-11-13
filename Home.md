@@ -10,6 +10,7 @@ Welcome to the U.S. Life Cycle Inventory (LCI) Database Content Repository.  Thi
 ## List of Resources
 ### [USLCI Submission Handbook](https://github.com/uslci-admin/uslci-content/blob/dev/docs/submission_handbook/00-sub-handbook-landing.md)      
 ### USLCI Release Information
+  * [USLCI Update Press Release](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/press_release.md)
   * [Change log](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/change-log.md)
   * [USLCI Release Downloads](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/release-downloads.md)     
   * [Release statistics](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/release-stats.md)
