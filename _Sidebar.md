@@ -13,4 +13,6 @@
 
 [EPA Chemistry Dashboard](https://comptox.epa.gov/dashboard)
 
+[EPA Data Quality Indicators Guidance](https://cfpub.epa.gov/si/si\_public\_record\_report.cfm?Lab=NRMRL&amp;dirEntryId=321834)
+
 [uslci]: https://uslci.lcacommons.gov/
