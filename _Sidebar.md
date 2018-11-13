@@ -1,5 +1,5 @@
 ## Popular Links  
-[USLCI Update Press Release](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/press_release.md)
+[USLCI Update Press Release](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/press-release.md)
 
 [USLCI Submission Handbook](https://github.com/uslci-admin/uslci-content/blob/dev/docs/submission_handbook/00-sub-handbook-landing.md)  
 
