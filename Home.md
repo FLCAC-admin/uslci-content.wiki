@@ -1,10 +1,14 @@
-Welcome to the U.S. Life Cycle Inventory (LCI) Database Content Repository.  This repository contains supplemental resources for the [**USLCI online database**](https://uslci.lcacommons.gov/uslci/search).  The most important resources are shown in Table 1.  A complete list of USLCI resources is given in the List of Resources section below.
+Welcome to the U.S. Life Cycle Inventory (LCI) Database Content Repository.  This repository contains supplemental resources for the [**USLCI online database**](https://uslci.lcacommons.gov/uslci/search), a group of the Federal LCA Commons.  The most important resources are shown in Table 1.  A complete list of USLCI resources is given in the List of Resources section below.
 
-###### Table 1. Key USLCI Supplementary Resources
+###### Table 1. Key USLCI Supplementary Resources|
 
-| [USLCI Submission Handbook](https://github.com/uslci-admin/uslci-content/blob/dev/docs/submission_handbook/00-sub-handbook-landing.md) | [USLCI Release Downloads](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/release-downloads.md) |  
-|:---:|:---:|   
-| Guidelines and resources for publishing data in the USLCI | Complete USLCI downloads in the most common data formats |  
+| [USLCI Data Submission Handbook](https://github.com/uslci-admin/uslci-content/blob/dev/docs/submission_handbook/00-sub-handbook-landing.md) | [USLCI Database Downloads](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/release-downloads.md) |
+|:------:|:------:|   
+| Guidelines and resources for submitting data to and publishing in the USLCI | Complete USLCI database downloads in the most common data formats | 
+
+| [Metadata Guidance](https://github.com/uslci-admin/uslci-content/blob/dev/docs/submission_handbook/02-how-to-publish-in-the-uslci.md#metadata-guidance-tables) | [USLCI Update Press Release](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/press_release.md) |
+|:---:|:---:| 
+| Guidelines for completing metadata fields in openLCA unit &/or system processes | Release details & latest news on USLCI as a part of the Federal LCA Commons |  
 <br>
 
 ## List of Resources
@@ -23,3 +27,4 @@ Welcome to the U.S. Life Cycle Inventory (LCI) Database Content Repository.  Thi
   * [openLCA Software - Older Versions](https://sourceforge.net/projects/openlca/files/openlca_framework/)
   * [openLCA Manuals & Learning Resources](https://www.openlca.org/learning/)
   * [EPA Chemistry Dashboard](https://comptox.epa.gov/dashboard) - provides access to chemical structures, synonyms (for nomenclature purposes), and other physicochemical property data associated with chemical substances; data are compiled from EPA's computational toxicology research databases and public domain databases
+  * [EPA Guidance on Data Quality Assessment for LCI Data](https://cfpub.epa.gov/si/si\_public\_record\_report.cfm?Lab=NRMRL&amp;dirEntryId=321834) - provides guidance on selecting process- and flow-level indicators for your life cycle inventory (LCI) data, especially using the EPA Data Quality Pedigree Matrix in openLCA
