@@ -6,7 +6,7 @@ Welcome to the U.S. Life Cycle Inventory (LCI) Database Content Repository.  Thi
 |:------:|:------:|   
 | Guidelines and resources for submitting data to and publishing in the USLCI | Complete USLCI database downloads in the most common data formats | 
 
-| [Metadata Guidance](https://github.com/uslci-admin/uslci-content/blob/dev/docs/submission_handbook/02-how-to-publish-in-the-uslci.md#metadata-guidance-tables) | [USLCI Update Press Release](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/press_release.md) |
+| [Metadata Guidance](https://github.com/uslci-admin/uslci-content/blob/dev/docs/submission_handbook/02-how-to-publish-in-the-uslci.md#metadata-guidance-tables) | [USLCI Update Press Release](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/press-release.md) |
 |:---:|:---:| 
 | Guidelines for completing metadata fields in openLCA unit &/or system processes | Release details & latest news on USLCI as a part of the Federal LCA Commons |  
 <br>
@@ -14,7 +14,7 @@ Welcome to the U.S. Life Cycle Inventory (LCI) Database Content Repository.  Thi
 ## List of Resources
 ### [USLCI Submission Handbook](https://github.com/uslci-admin/uslci-content/blob/dev/docs/submission_handbook/00-sub-handbook-landing.md)      
 ### USLCI Release Information
-  * [USLCI Update Press Release](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/press_release.md)
+  * [USLCI Update Press Release](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/press-release.md)
   * [Change log](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/change-log.md)
   * [USLCI Release Downloads](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/release-downloads.md)     
   * [Release statistics](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/release-stats.md)
