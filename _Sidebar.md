@@ -15,4 +15,6 @@
 
 [EPA Data Quality Indicators Guidance](https://cfpub.epa.gov/si/si\_public\_record\_report.cfm?Lab=NRMRL&amp;dirEntryId=321834)
 
+[NAICS Classification Manual](https://github.com/uslci-admin/uslci-content/blob/dev/docs/2017%20NAICS%20Classification%20Manual%20(Full).pdf)
+
 [uslci]: https://uslci.lcacommons.gov/
