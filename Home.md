@@ -28,5 +28,6 @@ Welcome to the U.S. Life Cycle Inventory (LCI) Database Content Repository.  Thi
     * US EPA - Data Quality System
   * [openLCA Software - Older Versions](https://sourceforge.net/projects/openlca/files/openlca_framework/)
   * [openLCA Manuals & Learning Resources](https://www.openlca.org/learning/)
+  * [NAICS Classification Manual](https://github.com/uslci-admin/uslci-content/blob/dev/docs/2017%20NAICS%20Classification%20Manual%20(Full).pdf)
   * [EPA Chemistry Dashboard](https://comptox.epa.gov/dashboard) - provides access to chemical structures, synonyms (for nomenclature purposes), and other physicochemical property data associated with chemical substances; data are compiled from EPA's computational toxicology research databases and public domain databases
   * [EPA Guidance on Data Quality Assessment for LCI Data](https://cfpub.epa.gov/si/si\_public\_record\_report.cfm?Lab=NRMRL&amp;dirEntryId=321834) - provides guidance on selecting process- and flow-level indicators for your life cycle inventory (LCI) data, especially using the EPA Data Quality Pedigree Matrix in openLCA
