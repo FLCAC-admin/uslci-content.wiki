@@ -11,6 +11,8 @@
     
 [openLCA Downloads](https://www.openlca.org/download/)       
 
+[EPA Substance Registry Service (SRS)](https://ofmpub.epa.gov/sor_internet/registry/substreg/LandingPage.do)
+
 [EPA Chemistry Dashboard](https://comptox.epa.gov/dashboard)
 
 [EPA Data Quality Indicators Guidance](https://cfpub.epa.gov/si/si\_public\_record\_report.cfm?Lab=NRMRL&amp;dirEntryId=321834)
