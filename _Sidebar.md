@@ -11,9 +11,11 @@
     
 [openLCA Downloads](https://www.openlca.org/download/)       
 
-[EPA Substance Registry Service (SRS)](https://ofmpub.epa.gov/sor_internet/registry/substreg/LandingPage.do)
+[Federal LCA Commons](https://www.lcacommons.gov/)
 
-[EPA Chemistry Dashboard](https://comptox.epa.gov/dashboard)
+[US EPA Data Quality](https://github.com/uslci-admin/uslci-content/blob/dev/docs/submission_handbook/04-resources/04-App-G.md)
+
+[Federal Elementary Flow List (FEDEFL)](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List)
 
 [EPA Data Quality Indicators Guidance](https://cfpub.epa.gov/si/si\_public\_record\_report.cfm?Lab=NRMRL&amp;dirEntryId=321834)
 
