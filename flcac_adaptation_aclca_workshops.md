@@ -1,3 +1,5 @@
+#### This announcement is duplicated from the [Federal LCA Commons landing page](https://www.lcacommons.gov) for August 2020.
+
 # **FLCAC Adaptation of the Federal Elementary Flow List (FEDEFL) &amp; TRACIv2.1**
 
 Since Spring quarter 2020, the [USLCI Database ](https://www.lcacommons.gov/lca-collaboration/search/page=1&amp;group=National_Renewable_Energy_Laboratory)is now the first repo on the [Federal LCA Commons (FLCAC)](https://www.lcacommons.gov/) to be completely updated to the [Federal Elementary Flow List (FEDEFL)](https://cfpub.epa.gov/si/si_public_record_Report.cfm?Lab=NRMRL&amp;dirEntryId=347251). The US EPA, the lead agency on the FEDEFL, worked with NREL to help [map and convert](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/wiki/FEDEFL-in-openLCA) the USLCI database to the FEDEFL. The EPA&#39;s [Heavy Equipment Operation](https://www.lcacommons.gov/lca-collaboration/search/page=1&amp;group=US_Environmental_Protection_Agency) repo is also compatible with the FEDEFL (as originally compiled).
