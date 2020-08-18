@@ -12,7 +12,9 @@ Welcome to the U.S. Life Cycle Inventory (LCI) Database Content Repository.  Thi
 <br>
 
 ## List of Resources
-### [USLCI Submission Handbook](https://github.com/uslci-admin/uslci-content/blob/dev/docs/submission_handbook/00-sub-handbook-landing.md)   
+### [USLCI Submission Handbook](https://github.com/uslci-admin/uslci-content/blob/dev/docs/submission_handbook/00-sub-handbook-landing.md)  
+### [FEDEFL-Adapted LCI & LCIA Methods](https://github.com/uslci-admin/uslci-content/wiki/FEDEFL-Adapted-LCI-&-LCIA-Methods)
+ 
 ### [NREL Federal LCA Commons Coordination Report](https://github.com/uslci-admin/uslci-content/blob/dev/docs/coordination_report/toc.md)
   
 ### USLCI Release Information
