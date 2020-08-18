@@ -1,8 +1,6 @@
-# Resources for Running LCI/LCIA Calculations on USLCI Data
-
 As a repository on the [Federal LCA Commons (FLCAC)](https://www.lcacommons.gov), the [US Life Cycle Inventory (USLCI) Database](https://www.lcacommons.gov/lca-collaboration/search/page=1&group=National_Renewable_Energy_Laboratory) is adapting emerging conventions and standards for interoperability and harmonization (please see the [USLCI Data Submission Handbook](https://github.com/uslci-admin/uslci-content/blob/dev/docs/submission_handbook/00-sub-handbook-landing.md) for details). Since 2020, the USLCI Database has converted to using the [Federal Elementary Flow List (FEDEFL)](https://cfpub.epa.gov/si/si_public_record_report.cfm?dirEntryId=347251&Lab=NRMRL&subject=Land%20and%20Waste%20Management%20Research&showCriteria=0&searchAll=Waste%20Management%20or%20Nitrogen%20Management%20or%20Contaminated%20Sites%20or%20Ground%20Water%20or%20Materials%20Management%20or%20Sediment%20Toxicity&sortBy=revisionDate&startIndex=51&displayIt=Yes). As such, life cycle inventory (LCI) and life cycle impact assessment (LCIA) methods are also being converted to be compatible with this nomenclature approach. While the full FEDEFL-adapted ReCiPe 2016 E, H, and I plus TRACIv2.1 are available on the FLCAC server, some users have experienced delays in downloading, importing, and running calculations with these methods.
 
-For the convenience of USLCI Database end-users, these faster workaround resources are provided for running LCI and LCIA calculations on USLCI (and other FEDEFL-adapted FLCAC data) in openLCA.
+**For the convenience of USLCI Database end-users, these faster workaround resources (see below) are provided for running LCI and LCIA calculations on USLCI (and other FEDEFL-adapted FLCAC data) in openLCA.**
 
 ## FEDEFL-Adapted LCIA Methods
 
