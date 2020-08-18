@@ -1,0 +1,34 @@
+# Resources for Running LCI/LCIA Calculations on USLCI Data
+
+As a repository on the [Federal LCA Commons (FLCAC)](https://www.lcacommons.gov), the [US Life Cycle Inventory (USLCI) Database](https://www.lcacommons.gov/lca-collaboration/search/page=1&group=National_Renewable_Energy_Laboratory) is adapting emerging conventions and standards for interoperability and harmonization (please see the [USLCI Data Submission Handbook](https://github.com/uslci-admin/uslci-content/blob/dev/docs/submission_handbook/00-sub-handbook-landing.md) for details). Since 2020, the USLCI Database has converted to using the [Federal Elementary Flow List (FEDEFL)](https://cfpub.epa.gov/si/si_public_record_report.cfm?dirEntryId=347251&Lab=NRMRL&subject=Land%20and%20Waste%20Management%20Research&showCriteria=0&searchAll=Waste%20Management%20or%20Nitrogen%20Management%20or%20Contaminated%20Sites%20or%20Ground%20Water%20or%20Materials%20Management%20or%20Sediment%20Toxicity&sortBy=revisionDate&startIndex=51&displayIt=Yes). As such, life cycle inventory (LCI) and life cycle impact assessment (LCIA) methods are also being converted to be compatible with this nomenclature approach. While the full FEDEFL-adapted ReCiPe 2016 E, H, and I plus TRACIv2.1 are available on the FLCAC server, some users have experienced delays in downloading, importing, and running calculations with these methods.
+
+For the convenience of USLCI Database end-users, these faster workaround resources are provided for running LCI and LCIA calculations on USLCI (and other FEDEFL-adapted FLCAC data) in openLCA.
+
+## FEDEFL-Adapted LCIA Methods
+
+The [ReCiPe 2016 - Midpoint_H_json_NOFLOWS] and [TRACI_2.1_json_NOFLOWS] zip files are LCIA method files that will read your existing LCI database and apply factors for the FEDEFL-adapted elementary flows it contains. In other words, these files do not include the entire ReCiPe and TRACI flow lists, but they do reflect the full method. 
+
+These "NO FLOWS" method files allow for faster download, import, and application of the LCIA methods to FEDEFL-adapted databases (e.g., USLCI, EPA Heavy Equipment). The zipped JSON file must be imported to an existing LCI database using the FEDEFL to function as an LCIA method. 
+
+Please note that if new datasets that contain additional FEDEFL-adapted elementary flows are _added to your database_, these "NO FLOWS" LCIA methods should be deleted from the database and then, re-imported to ensure any new flows are captured.
+
+## FEDEFL-Adapted CED Method
+
+This cumulative energy demand (CED) LCI method was created to support the application of the CED method to FEDEFL-adapted LCI data FLCAC. All heating values are per the FEDEFL method, and the list of external references is found on the EPA [FEDEFL GitHub](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/tree/master/fedelemflowlist/input). For example, the uranium heating value of 500 GJ/kg is based on a 45,000 MWd/t burn-up of 3.5% enriched U in a light water reactor (LWR). This factor is for 'Natural Uranium, in LWR' per the [World-Nuclear Association](https://www.world-nuclear.org/information-library/facts-and-figures/heat-values-of-various-fuels.aspx).
+
+This CED method is based on the categorization scheme used in Frischknecht et al. (2003) found in the ecoinvent report **_"Implementation of Life Cycle Impact Assessment Methods"_**. 
+
+Note that:
+
+ * The method is based on higher heating values (HHV). 
+ * Wood (_"Wood"_, _"Hardwood"_, _"Softwood"_) and biomass (_"Biomass"_) flows from nature are included in this methodology but must be examined in the context of each specific LCI to flag and account for the energy of material resources due to the frequent use of wood and biomass as material feedstocks.
+ * Similarly, the onus of separating the energy of material use of fossil resources is left to the practitioner in the context of each specific application. NOTE: There are exchange comments in USLCI plastic resins datasets where natural gas inputs are intended for material use.
+ * Normalization is based on tonne oil equivalents based on the global average factor from the [World-nuclear Association](https://www.world-nuclear.org/information-library/facts-and-figures/heat-values-of-various-fuels.aspx). One tonne of oil equivalent (toe) is equal to 41.868 GJ. Each impact category is given the weighting factor 1 (i.e., are weighted equally). 
+ * Other adaptations: The technosphere flow 'Energy, unspecified' is included in the 'Non-renewable, fossil' category as this flow is present in many datasets of USLCI with the exchange comment ("Represents other fossil energy inputs").
+ * Not included: Energy from hydrogen from water resources; Energy, recovered; Steam from waste incineration.
+
+### NOTE
+Please note that [previous releases](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/release-downloads.md) of the USLCI Database may contain the previously used nomenclature but do not reflect important updates and corrections made alongside the FEDEFL transition (see the [USLCI Press Release](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/press-release.md) and [ChangeLog](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/change-log.md) for details). 
+
+To ensure these important database updates are reflected in your data, it is not recommended to revert to prior versions of the USLCI Database. 
+
