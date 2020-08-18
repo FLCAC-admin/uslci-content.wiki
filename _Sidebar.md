@@ -17,7 +17,7 @@
 
 [Federal Elementary Flow List (FEDEFL)](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List)
 
-[LCI & LCIA Methods](https://github.com/uslci-admin/uslci-content/tree/dev/docs/methods)
+[FEDEFL-Adapted LCI & LCIA Methods](https://github.com/uslci-admin/uslci-content/tree/dev/docs/methods)
 
 [EPA Data Quality Indicators Guidance](https://cfpub.epa.gov/si/si\_public\_record\_report.cfm?Lab=NRMRL&amp;dirEntryId=321834)
 
