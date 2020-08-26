@@ -14,9 +14,9 @@ Please note that if you **_add any new datasets_** that contain additional FEDEF
 
 ## FEDEFL-Adapted CED Method
 
-The [Methods Folder](https://github.com/uslci-admin/uslci-content/tree/dev/docs/methods) also contains an openLCA .zolca file that is a cumulative energy demand (CED) LCI method for FEDEFL-adapted datasets. This method was created to support the application of the CED method to FEDEFL-adapted LCI data FLCAC. Simply download the .zolca file and import it into your LCI database in openLCA.  
+This [JSON-LD Zipped CED Method](https://app.box.com/s/rmexmxi3dycgsj82wu5unomvpt2ky9cn) file is a cumulative energy demand (CED) LCI method for FEDEFL-adapted datasets. This method was created to support the application of the CED method to FEDEFL-adapted LCI data FLCAC. Simply download the JSON-LD zipped file and import it into your LCI database to apply.  
 
-This CED method is based on the categorization scheme used in Frischknecht et al. (2003) found in the ecoinvent report **_"Implementation of Life Cycle Impact Assessment Methods"_**. All heating values are per the FEDEFL method, and the list of external references is found on the EPA [FEDEFL GitHub](https://github.com/hottleta/Federal-LCA-Commons-Elementary-Flow-List/tree/master/fedelemflowlist/input). For example, the uranium heating value of 500 GJ/kg is based on a 45,000 MWd/t burn-up of 3.5% enriched U in a light water reactor (LWR). This factor is for 'Natural Uranium, in LWR' per the [World-Nuclear Association](https://www.world-nuclear.org/information-library/facts-and-figures/heat-values-of-various-fuels.aspx).
+This CED method is based on the categorization scheme used in Frischknecht et al. (2003) found in the ecoinvent report **_"Implementation of Life Cycle Impact Assessment Methods"_**. All heating values are per the FEDEFL method, and the list of external references is found on the EPA [FEDEFL GitHub](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/tree/master/fedelemflowlist/input). For example, the uranium heating value of 500 GJ/kg is based on a 45,000 MWd/t burn-up of 3.5% enriched U in a light water reactor (LWR). This factor is for 'Natural Uranium, in LWR' per the [World-Nuclear Association](https://www.world-nuclear.org/information-library/facts-and-figures/heat-values-of-various-fuels.aspx).
 
 Note that:
 
@@ -31,4 +31,3 @@ Note that:
 Please note that [previous releases](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/release-downloads.md) of the USLCI Database may contain the previously used nomenclature but do not reflect important updates and corrections made alongside the FEDEFL transition (see the [USLCI Press Release](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/press-release.md) and [ChangeLog](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/change-log.md) for details). 
 
 To ensure these important database updates are reflected in your data, it is not recommended to revert to prior versions of the USLCI Database. 
-
