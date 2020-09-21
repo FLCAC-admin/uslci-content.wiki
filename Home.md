@@ -16,6 +16,7 @@ Welcome to the U.S. Life Cycle Inventory (LCI) Database Content Repository.  Thi
 ### [USLCI Quick Help Videos](https://www.youtube.com/playlist?list=PLmIn8Hncs7bFUOyXZNGXwG4LtdoTfLz6Q)
 
 ### [FEDEFL-Adapted LCI & LCIA Methods](https://github.com/uslci-admin/uslci-content/wiki/FEDEFL-Adapted-LCI-&-LCIA-Methods)
+### [Guidance on Avoiding Unmappable Elementary Flows](https://github.com/uslci-admin/uslci-content/wiki/unmappable_flows)
  
 ### [NREL Federal LCA Commons Coordination Report](https://github.com/uslci-admin/uslci-content/blob/dev/docs/coordination_report/toc.md)
   
