@@ -1,6 +1,13 @@
 # USLCI Overview
 Since 2017, the USLCI Database is a repository on the [Federal LCA Commons Collaboration Server](https://www.lcacommons.gov/lca-collaboration/search) [National_Renewable_Energy_Laboratory](https://www.lcacommons.gov/lca-collaboration/National_Renewable_Energy_Laboratory/USLCI) group. The Collaboration Server platform has been developed through a cooperative agreement with Green Delta and the USDA [National Agricultural Library (NAL)](https://www.nal.usda.gov/main/) to provide a common access point for LCA data under the [Federal LCA Commons](https://www.lcacommons.gov/catalog) coordinated activities. This repository and version control software allows distributed workgroups to develop, share, and publish LCA data using an open-source LCA software format. 
 
+:tv: :sound: <br>
+
+For video guidance on accessing, navigating, versioning, using, and submitting data to the USLCI Database (and more), please see the [USLCI Quick Help Video Series](https://www.youtube.com/playlist?list=PLmIn8Hncs7bFUOyXZNGXwG4LtdoTfLz6Q) on NREL's Learning YouTube channel.
+<br> 
+:tv: :sound:
+
+
 ## USLCI on the Federal LCA Commons
 
 NREL is collaborating with the [US Department of Agriculture (USDA)](https://www.usda.gov/) the [Environmental Protection Agency (EPA)](https://www.epa.gov/), the [National Energy Technology Library (NETL)](https://www.netl.doe.gov/), the [Argonne National Laboratory (ANL)](http://www.anl.gov/), the [US Army Corps of Engineers (USACE)](https://www.usace.army.mil/), the [Federal Highway Administration (FHWA)](https://www.fhwa.dot.gov/), the [US Forest Service (USFS)](https://www.fs.fed.us/), the [Federal Aviation Administration (FAA)](https://www.faa.gov/), and the [National Institute of Standards and Technologies (NIST)](https://www.nist.gov/) to develop a US Federal LCA Data Commons. This ongoing effort endeavors to provide improved and coordinated access to Federal LCA data. 
