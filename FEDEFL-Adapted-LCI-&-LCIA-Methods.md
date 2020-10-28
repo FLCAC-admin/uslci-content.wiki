@@ -30,4 +30,4 @@ Note that:
 ### NOTE
 Please note that [previous releases](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/release-downloads.md) of the USLCI Database may contain the previously used nomenclature but do not reflect important updates and corrections made alongside the FEDEFL transition (see the [USLCI Press Release](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/press-release.md) and [ChangeLog](https://github.com/uslci-admin/uslci-content/blob/dev/docs/release_info/change-log.md) for details). 
 
-To ensure these important database updates are reflected in your data, it is not recommended to revert to prior versions of the USLCI Database. 
+To ensure these important database updates are reflected in your data, it is not recommended to revert to prior versions of the USLCI Database. For guidance on USLCI Versioning & Updating (and more), please see the [USLCI Quick Help Video Series](https://www.youtube.com/playlist?list=PLmIn8Hncs7bFUOyXZNGXwG4LtdoTfLz6Q) on NREL's Learning YouTube channel.
