@@ -10,6 +10,14 @@ Welcome to the U.S. Life Cycle Inventory (LCI) Database Content Repository.  Thi
 |:---:|:---:| 
 | Guidelines for completing metadata fields in openLCA unit &/or system processes | Release details & latest news on USLCI as a part of the Federal LCA Commons |  
 <br>
+:tv: :sound: <br>
+
+For video guidance on accessing, navigating, versioning, using, and submitting data to the USLCI Database (and more), please see the [USLCI Quick Help Video Series](https://www.youtube.com/playlist?list=PLmIn8Hncs7bFUOyXZNGXwG4LtdoTfLz6Q) on NREL's Learning YouTube channel.
+<br> 
+
+
+:tv: :sound:
+
 
 ## List of Resources
 ### [USLCI Overview](https://github.com/uslci-admin/uslci-content/wiki/overview)  
