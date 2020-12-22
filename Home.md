@@ -22,6 +22,7 @@ For video guidance on accessing, navigating, versioning, using, and submitting d
 ## List of Resources
 ### [USLCI Overview](https://github.com/uslci-admin/uslci-content/wiki/overview)  
 ### [USLCI Quick Help Videos](https://www.youtube.com/playlist?list=PLmIn8Hncs7bFUOyXZNGXwG4LtdoTfLz6Q)
+### [Running Calculations on USLCI in openLCA](https://github.com/uslci-admin/uslci-content/wiki/Running-Calculations-on-USLCI-in-openLCA)
 
 ### [FEDEFL-Adapted LCI & LCIA Methods](https://github.com/uslci-admin/uslci-content/wiki/FEDEFL-Adapted-LCI-&-LCIA-Methods)
 ### [Guidance on Avoiding Unmappable Elementary Flows](https://github.com/uslci-admin/uslci-content/wiki/unmappable_flows)
