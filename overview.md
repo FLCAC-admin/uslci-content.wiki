@@ -65,5 +65,5 @@ Of course, the **"Search"** feature is also available on the [Federal LCA Common
 
 ## Questions & Feedback
 
-We welcome feedback and questions regarding the USLCI Database & Support Content. Please contact the [USLCI Data Curator](mailto:Rebe.Feraldi@lac-group.com) or the [USLCI Webmaster](lci@nrel.gov) with any concerns, questions, and/or to coordinate submitting data to the USLCI Database.
+We welcome feedback and questions regarding the USLCI Database & Support Content. Please contact the [USLCI Data Curator](mailto:uslci@erg.com) or the [USLCI Webmaster](lci@nrel.gov) with any concerns, questions, and/or to coordinate submitting data to the USLCI Database.
 <br>
