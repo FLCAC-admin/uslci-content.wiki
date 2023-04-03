@@ -14,7 +14,7 @@ Please note that if you **_add any new datasets_** that contain additional FEDEF
 
 ## FEDEFL-Adapted CED Method
 
-This [Methods Folder](https://github.com/uslci-admin/uslci-content/tree/dev/docs/methods) also contains files for a cumulative energy demand (CED) LCI method for FEDEFL-adapted datasets. The CED method is available in three file formats: JSON-LD, ILCD, and the openLCA software .zolca file format. This method was created to support the application of the CED method to FEDEFL-adapted LCI data FLCAC. Simply download the JSON-LD zipped file and import it into your LCI database to apply when running calculations.
+This [Methods Folder](https://github.com/uslci-admin/uslci-content/tree/dev/docs/methods) also contains files for a cumulative energy demand (CED) LCI method for FEDEFL-adapted datasets. The CED method is available in JSON-LD file format. This method was created to support the application of the CED method to FEDEFL-adapted LCI data FLCAC. Simply download the JSON-LD zipped file and import it into your LCI database to apply when running calculations.
 ***
 
 
